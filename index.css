@@ -1,0 +1,96 @@
+html,body{
+    margin: 0;
+    height: 100%;
+   font-size: 10pt;
+   font-family: 'Times New Roman', Times, serif;
+   
+  
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    overflow: auto;
+    background:url(https://www.clubmahindra.com/blog/media/section_images/placestovi-74662d4ef6e7960.jpg);
+   color: white;
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   
+}
+ section .leftpanel{
+ width: 400px;
+ margin-left: 200px;
+
+}
+section .leftpanel h1{
+    font-size: 45pt;
+
+}
+section .leftpanel p{
+    font-size: 20pt;
+}
+ section .rightpanel{
+    background: white;
+    color: black;
+    width: 400px;
+    height: 350px;
+    margin-right: 200px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+
+}
+section .rightpanel .caption{
+    margin-top: 10px;
+
+}
+section .rightpanel input{
+    height: 35px;
+    border: 1px solid lightgrey;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+section .rightpanel .fpassword{
+    margin-top:5px ;
+    text-align: right;
+
+}
+section .rightpanel .fpassword span,
+section .rightpanel .signup span{
+    color: blue;
+    cursor: pointer;
+}
+section .rightpanel .fpassword span:hover{
+    color: blue;
+
+}
+section .rightpanel button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background: dodgerblue;
+    cursor: pointer;
+    color: white;
+    margin-top: 10px;
+
+}
+section .rightpanel button:hover,
+section .rightpanel .signup span:hover{
+    cursor: pointer;
+
+
+}
+section .rightpanel .signup{
+    margin-top: 20px;
+    font-size: 15px;
+
+
+}
+
+
+
+
+

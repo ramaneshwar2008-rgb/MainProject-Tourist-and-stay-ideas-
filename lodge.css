@@ -1,0 +1,123 @@
+*
+{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    
+}
+.header
+{
+    width:100%;
+    height:20vh;
+    background:burlywood;
+    padding:16px 24px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color:white;
+}
+.header img
+{
+    width:100px;
+    height:100px;
+    border-radius: 50%;
+
+}
+.header h1
+{
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+}
+.header button
+{
+    background-color: #777;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.header button:hover
+{
+    box-shadow: 0 0 4px grey;
+    color:whitesmoke;
+    background-color:rgb(49, 45, 45);
+}
+.container
+{
+    display: flex;
+}
+
+.aside 
+{
+    width: 250px;
+    height:70vh;
+    background-color:grey;
+    padding: 26px;
+    flex:1;
+}
+
+.aside ul
+{
+    list-style: none;
+    padding: 5px;
+    list-style: none;
+    
+}
+
+.aside li 
+{
+    margin-bottom: 19px;
+    padding: 11px;
+    background-color: #bbb;
+    border-radius: 7px;
+    cursor:pointer;
+}
+
+.aside li:hover 
+{
+    background-color: #999;
+    
+}
+aside li a{
+    list-style-type: none;
+}
+.section
+{
+    flex:4;
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:15px;
+    padding:10px;
+    margin:10px;
+}
+.card 
+{
+    background-color: #aaa;
+    padding: 50px 50px;
+    width:450px;
+    height:170px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 2px 2px 4px black;
+    transition: transform 0.3s ease-in;
+      
+}
+.card:hover 
+{
+    background-color: #888;
+    transform: translateY(-10px);
+}
+.footer 
+{
+    text-align: center;
+    background:burlywood;
+    color: white;
+    padding: 10px;
+    height:10vh
+}
